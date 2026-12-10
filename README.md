@@ -1,5 +1,7 @@
 # SoloScreen
 
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
+
 Бесплатная утилита для macOS: при подключении AR-очков гасит встроенный экран
 MacBook и оставляет изображение только на очках, а когда очки отключаются —
 возвращает встроенный экран обратно.
@@ -220,3 +222,13 @@ VERSION=0.1.0 ./Scripts/make-dmg.sh
 ## Лицензия
 
 MIT
+
+## Поддержать проект
+
+Проект делается один, в свободное время и бесплатно. Если он сэкономил вам время —
+можно отблагодарить:
+
+- **GitHub Sponsors**: https://github.com/sponsors/davnozdu — разово или ежемесячно
+- **PayPal**: https://paypal.me/davnozdu
+
+[![Sponsor](https://img.shields.io/badge/Sponsor-GitHub%20Sponsors-EA4AAA?logo=github&logoColor=white)](https://github.com/sponsors/davnozdu)
